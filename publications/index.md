@@ -99,6 +99,45 @@ function filterPubs(type) {
 <!-- ===================== JOURNALS ======================= -->
 <!-- ===================================================== -->
 
+<div class="pub conference">
+  <div class="pub-left">
+    <div class="pub-title"><b><a href="https://openreview.net/forum?id=slJMnscpUf&referrer=%5BAuthor%20Console%5D%28%2Fgroup%3Fid%3DICLR.cc%2F2027%2FConference%2FAuthors%23your-submissions%29" class="paper-link">Beyond Arrow: From Impossibility to Possibility in Multi-Criteria Benchmarking</a></b></div>
+    <div class="pub-meta">ICLR 2027</div>
+    <span class="tag">CORE A*</span>
+
+  <details><summary>Abstract</summary>
+   Modern benchmarks such as HELM MMLU account for multiple metrics like accuracy, robustness and efficiency. When trying to turn these metrics into a single ranking, natural aggregation procedures can produce cyclic pairwise comparisons or rankings that are unstable to changes in the model set. We formalize this aggregation as a social choice problem where each metric induces a preference ranking over models on each dataset, and a benchmark operator aggregates these votes across metrics. While prior work has focused on Arrow's impossibility result, we identify sufficient conditions under which the impossibility disappears and meaningful multi-criteria benchmarking becomes possible. In particular, we deal with three restrictions on the combinations of rankings and show that on single-peaked, group-separable and distance-restricted preferences, the benchmark operator allows for the construction of well-behaved rankings of the involved models. Empirically, we investigate several modern benchmark suites like HELM MMLU and verify which structural conditions are fulfilled on which benchmark problems.
+     </details>
+  </div>
+  <img src="/assets/ICLR-logo.svg">
+</div>
+
+<div class="pub conference">
+  <div class="pub-left">
+    <div class="pub-title"><b><a href="https://arxiv.org/abs/2605.23628" class="paper-link">How Hard is it to Rig a Benchmark? A Social Choice Analysis of Leaderboard Robustness</a></b></div>
+    <div class="pub-meta">NeurIPS 2026</div>
+    <span class="tag">CORE A*</span>
+
+  <details><summary>Abstract</summary>
+    Multi-task benchmarks have become a central pillar of machine learning research, yet their growing influence has incentivised benchmark gaming -- strategic actions taken to improve the leaderboard rank of a specific model. Treating datasets as voters and models as candidates, we consider benchmark-specific training -- the inclusion of benchmark data in training -- as a form of election manipulation. For any ordinal benchmark, the problem of choosing datasets to train on so that a target model becomes top-ranked corresponds to shift bribery, a class of manipulation problems from computational social choice. Leveraging this identification, we show that the benchmark-specific training problem is NP-hard under Borda count and mean win rate. Complementing this worst-case perspective, we introduce the instance-level robustness, the minimum number of datasets a model developer must include in training to top a given leaderboard, and derive expressions for it under arithmetic mean, median, mean win rate and pairwise majority. We evaluate these expressions on MMLU under HELM and on BIG-Bench Hard (BBH) under the Open LLM Leaderboard. Across both suites, mean win rate is hardest to manipulate: this gap is clear on BBH (24 tasks, 4507 models), where its median robustness is 22 tasks (92%), compared with 13 (54%) under arithmetic mean and 12 (50%) under median and pairwise majority.
+     </details>
+  </div>
+  <img src="/assets/nips.svg">
+</div>
+
+<div class="pub conference">
+  <div class="pub-left">
+    <div class="pub-title"><b><a href="https://link.springer.com/chapter/10.1007/978-3-032-37976-4_27" class="paper-link">Robust Bayes Acts under Prior Perturbations: Contamination, Stability, and Selection Paths</a></b></div>
+    <div class="pub-meta">MDAI 2026</div>
+     <span class="tag">CORE B</span>
+
+  <details><summary>Abstract</summary>
+    Multi-task benchmarks have become a central pillar of machine learning research, yet their growing influence has incentivised benchmark gaming -- strategic actions taken to improve the leaderboard rank of a specific model. Treating datasets as voters and models as candidates, we consider benchmark-specific training -- the inclusion of benchmark data in training -- as a form of election manipulation. For any ordinal benchmark, the problem of choosing datasets to train on so that a target model becomes top-ranked corresponds to shift bribery, a class of manipulation problems from computational social choice. Leveraging this identification, we show that the benchmark-specific training problem is NP-hard under Borda count and mean win rate. Complementing this worst-case perspective, we introduce the instance-level robustness, the minimum number of datasets a model developer must include in training to top a given leaderboard, and derive expressions for it under arithmetic mean, median, mean win rate and pairwise majority. We evaluate these expressions on MMLU under HELM and on BIG-Bench Hard (BBH) under the Open LLM Leaderboard. Across both suites, mean win rate is hardest to manipulate: this gap is clear on BBH (24 tasks, 4507 models), where its median robustness is 22 tasks (92%), compared with 13 (54%) under arithmetic mean and 12 (50%) under median and pairwise majority.
+     </details>
+  </div>
+  <img src="/assets/mdai.webp">
+</div>
+
 <div class="pub journal">
   <div class="pub-left">
     <div class="pub-title"><b><a href="https://doi.org/10.1016/j.ins.2026.123906" class="paper-link">Empirical Decision Theory</a></b></div>
@@ -208,45 +247,6 @@ function filterPubs(type) {
 <!-- ===================================================== -->
 <!-- ================= CONFERENCES ======================= -->
 <!-- ===================================================== -->
-
-<div class="pub conference">
-  <div class="pub-left">
-    <div class="pub-title"><b><a href="https://openreview.net/forum?id=slJMnscpUf&referrer=%5BAuthor%20Console%5D%28%2Fgroup%3Fid%3DICLR.cc%2F2027%2FConference%2FAuthors%23your-submissions%29" class="paper-link">Beyond Arrow: From Impossibility to Possibility in Multi-Criteria Benchmarking</a></b></div>
-    <div class="pub-meta">ICLR 2027</div>
-    <span class="tag">CORE A*</span>
-
-  <details><summary>Abstract</summary>
-   Modern benchmarks such as HELM MMLU account for multiple metrics like accuracy, robustness and efficiency. When trying to turn these metrics into a single ranking, natural aggregation procedures can produce cyclic pairwise comparisons or rankings that are unstable to changes in the model set. We formalize this aggregation as a social choice problem where each metric induces a preference ranking over models on each dataset, and a benchmark operator aggregates these votes across metrics. While prior work has focused on Arrow's impossibility result, we identify sufficient conditions under which the impossibility disappears and meaningful multi-criteria benchmarking becomes possible. In particular, we deal with three restrictions on the combinations of rankings and show that on single-peaked, group-separable and distance-restricted preferences, the benchmark operator allows for the construction of well-behaved rankings of the involved models. Empirically, we investigate several modern benchmark suites like HELM MMLU and verify which structural conditions are fulfilled on which benchmark problems.
-     </details>
-  </div>
-  <img src="/assets/ICLR-logo.svg">
-</div>
-
-<div class="pub conference">
-  <div class="pub-left">
-    <div class="pub-title"><b><a href="https://arxiv.org/abs/2605.23628" class="paper-link">How Hard is it to Rig a Benchmark? A Social Choice Analysis of Leaderboard Robustness</a></b></div>
-    <div class="pub-meta">NeurIPS 2026</div>
-    <span class="tag">CORE A*</span>
-
-  <details><summary>Abstract</summary>
-    Multi-task benchmarks have become a central pillar of machine learning research, yet their growing influence has incentivised benchmark gaming -- strategic actions taken to improve the leaderboard rank of a specific model. Treating datasets as voters and models as candidates, we consider benchmark-specific training -- the inclusion of benchmark data in training -- as a form of election manipulation. For any ordinal benchmark, the problem of choosing datasets to train on so that a target model becomes top-ranked corresponds to shift bribery, a class of manipulation problems from computational social choice. Leveraging this identification, we show that the benchmark-specific training problem is NP-hard under Borda count and mean win rate. Complementing this worst-case perspective, we introduce the instance-level robustness, the minimum number of datasets a model developer must include in training to top a given leaderboard, and derive expressions for it under arithmetic mean, median, mean win rate and pairwise majority. We evaluate these expressions on MMLU under HELM and on BIG-Bench Hard (BBH) under the Open LLM Leaderboard. Across both suites, mean win rate is hardest to manipulate: this gap is clear on BBH (24 tasks, 4507 models), where its median robustness is 22 tasks (92%), compared with 13 (54%) under arithmetic mean and 12 (50%) under median and pairwise majority.
-     </details>
-  </div>
-  <img src="/assets/nips.svg">
-</div>
-
-<div class="pub conference">
-  <div class="pub-left">
-    <div class="pub-title"><b><a href="https://link.springer.com/chapter/10.1007/978-3-032-37976-4_27" class="paper-link">Robust Bayes Acts under Prior Perturbations: Contamination, Stability, and Selection Paths</a></b></div>
-    <div class="pub-meta">MDAI 2026</div>
-     <span class="tag">CORE B</span>
-
-  <details><summary>Abstract</summary>
-    Multi-task benchmarks have become a central pillar of machine learning research, yet their growing influence has incentivised benchmark gaming -- strategic actions taken to improve the leaderboard rank of a specific model. Treating datasets as voters and models as candidates, we consider benchmark-specific training -- the inclusion of benchmark data in training -- as a form of election manipulation. For any ordinal benchmark, the problem of choosing datasets to train on so that a target model becomes top-ranked corresponds to shift bribery, a class of manipulation problems from computational social choice. Leveraging this identification, we show that the benchmark-specific training problem is NP-hard under Borda count and mean win rate. Complementing this worst-case perspective, we introduce the instance-level robustness, the minimum number of datasets a model developer must include in training to top a given leaderboard, and derive expressions for it under arithmetic mean, median, mean win rate and pairwise majority. We evaluate these expressions on MMLU under HELM and on BIG-Bench Hard (BBH) under the Open LLM Leaderboard. Across both suites, mean win rate is hardest to manipulate: this gap is clear on BBH (24 tasks, 4507 models), where its median robustness is 22 tasks (92%), compared with 13 (54%) under arithmetic mean and 12 (50%) under median and pairwise majority.
-     </details>
-  </div>
-  <img src="/assets/mdai.webp">
-</div>
 
 <div class="pub conference">
   <div class="pub-left">
