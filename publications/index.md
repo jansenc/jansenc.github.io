@@ -190,6 +190,18 @@ function filterPubs(type) {
   <img src="/assets/ecsqaru.webp">
 </div>
 
+<div class="pub thesis">
+  <div class="pub-left">
+    <div class="pub-title"><b><a href="https://arxiv.org/abs/2501.10195" class="paper-link">Contributions to the Decision Theoretic Foundations of Machine Learning and Robust Statistics under Weakly Structured Information</a></b></div>
+    <div class="pub-meta">Habilitation thesis, Department of Statistics, LMU Munich (2025)</div>
+
+      <details><summary>Abstract</summary>
+    This habilitation thesis is cumulative and, therefore, is collecting and connecting research that I (together with several co-authors) have conducted over the last few years. Thus, the absolute core of the work is formed by the ten publications listed on page 5 under the name Contributions 1 to 10. The references to the complete versions of these articles are also found in this list, making them as easily accessible as possible for readers wishing to dive deep into the different research projects. The chapters following this thesis, namely Parts A to C and the concluding remarks, serve to place the articles in a larger scientific context, to (briefly) explain their respective content on a less formal level, and to highlight some interesting perspectives for future research in their respective contexts. Naturally, therefore, the following presentation has neither the level of detail nor the formal rigor that can (hopefully) be found in the papers. The purpose of the following text is to provide the reader an easy and high-level access to this interesting and important research field as a whole, thereby, advertising it to a broader audience.
+     </details>
+  </div>
+  <img src="/assets/lmu.jpg">
+</div>
+
 <div class="pub preprint">
   <div class="pub-left">
     <div class="pub-title"><b><a href="https://arxiv.org/abs/2502.14581" class="paper-link">A Statistical Case Against Empirical Human–AI Alignment</a></b></div>
@@ -411,6 +423,72 @@ Essays in Honor of Teddy Seidenfeld, Theory and Decision Library A (2022)</div>
   <img src="/assets/mss.jpg">
 </div>
 
+<div class="pub other">
+  <div class="pub-left">
+    <div class="pub-title"><b><a href="https://riviste.unimi.it/index.php/thereasoner/issue/view/2363" class="paper-link">What’s hot in Mathematical Philosophy?</a></b></div>
+    <div class="pub-meta">The Reasoner (2018)</div>
+
+      <details><summary>Abstract</summary>
+    An imprecise probabilitymodel P is called two-monotone  if  it  satisfies  the inequality P(A)+P(B)≤P(A∩B)+P(A∪B) for arbitrary events A and B.  Amuch   quoted   phrase   from Peter  Walley, the luminous figure   in   imprecise   probabilities,   is  that  he  doesn’t “...know   any   rationality   argument   for   two-monotonicity, beyond its computational convenience”. And obviously: Using a  model P that  is  two-monotone  is  computationally  very convenient,  since  for  instance  lower  and  upper  expectations of  arbitrary  (bounded)  gambles  can  be  computed  by  closed formulas. So,  more  interestingly:   What  about  the  second part of the statement, the “beyond” part?
+     </details>
+  </div>
+  <img src="/assets/reasoner.png">
+</div>
+
+<div class="pub thesis">
+  <div class="pub-left">
+    <div class="pub-title"><b><a href="https://doi.org/10.5282/edoc.22653" class="paper-link">Some contributions to decision making in complex information settings with imprecise probabilities and incomplete preferences: theoretical and algorithmic results</a></b></div>
+    <div class="pub-meta">Doctoral dissertation, Department of Statistics, LMU Munich (2018)</div>
+
+      <details><summary>Abstract</summary>
+    A significant amount of the challenges arising in the modern sciences can be reformulated as
+some suitable problem belonging to the theory of Decision Under Uncertainty. This includes
+parameter estimation and hypothesis testing in Statistics, modeling an agent’s preferences and
+choice behavior in Philosophy and Economics or the formalization of game theoretic problems.
+The basic model of this theory is equally simple and expressive: A decision maker (or agent)
+can choose an alternative (or act) X from a set G of different available options. However, the
+consequence that choosing X ∈ G yields depends on which potential state of the world from a set
+S turns out to be the true one. Formally, the objects of choice are represented by random elements
+X :S →A, where A is a set of consequences for which, usually, some additional order structure
+is available. For this very general setup, several concepts for obtaining an optimal alternative X∗
+from G have been proposed. However, almost all of these concepts (more or less directly) rely
+on the following assumptions: (I) the ability of the agent to characterize her beliefs about the
+states of the world from S by some classical probability measure π and (II) the availability of a
+cardinal utility function that adequately characterizes the agent’s preferences. Additionally, by
+(III) restricting the model to single agents, also the case where decisions have to be formed by
+inhomogeneous groups is excluded in the classical framework.
+The present cumulative PhD project models decision problems in settings with (potentially) very
+weakly structured, or incomplete, information available, i.e. in settings where one or more of the
+classical assumptions (I), (II) and (III) are violated. Moreover, we propose criteria for optimal
+decision making that are applicable in such weakly structured situations. Here, we lay a special
+focus on obtaining new theoretical insights into the properties of these optimal decisions and on
+providing algorithms capable of finding optimal decisions in these complex situations.
+Contribution 1 deals with decision problems where only assumption (I) is violated. We pro
+pose algorithms for computing optimal acts with respect to criteria based on uncertain classical
+probabilities as well as on imprecise probabilities. Further, we give conditions under which ran
+domization in decision making pays out and characterize these in terms of least favorable priors.
+Contribution 2 again deals with violations of assumption (I). We introduce a new decision
+criterion and provide a simple algorithm for evaluating it. Further, we propose two measures for
+quantifying the extent of E-Admissibility and give linear programming algorithms for computing
+these. Finally, we discuss some ideas in the context of ordinal decision theory.
+Contribution 3 investigates simultaneous violations of (I) and (II). We consider acts taking
+values in so-called preference systems and propose three approaches for constructing decision
+criteria: i) generalized expectation intervals, ii) global admissibility, and iii) local admissibility.
+Whenever suitable, we provide linear programming based algorithms for checking optimality.
+Contribution 4 deals with violations of (III). We propose a criterion for evaluating the ade
+quateness of preference aggregation procedures reflecting the group’s homogeneity. We show how
+to approximate our criterion if information is only imperfectly given and how to estimate these
+approximations from data. Finally, we compare common aggregation rules in a simulation study.
+Contribution 5 develops a linear programming method for detecting stochastic dominance for
+random variables with values in a partially ordered set. We study the dual program and discuss
+its properties. Subsequently, we address the question of inference by utilizing resampling methods
+as well as conservative bounds that are given by the application of Vapnik-Chervonenkis theory.
+
+     </details>
+  </div>
+  <img src="/assets/lmu.jpg">
+</div>
+
 <!-- ===================================================== -->
 <!-- ================= CONFERENCES ======================= -->
 <!-- ===================================================== -->
@@ -483,70 +561,29 @@ Partial Ordinal and Partial Cardinal Preferences</a></b></div>
 <!-- ================= THESES ============================= -->
 <!-- ===================================================== -->
 
-<div class="pub thesis">
+
+
+
+
+
+
+
+<!-- ===================================================== -->
+<!-- ================= OTHER ============================= -->
+<!-- ===================================================== -->
+
+
+
+<div class="pub other">
   <div class="pub-left">
-    <div class="pub-title"><b><a href="https://arxiv.org/abs/2501.10195" class="paper-link">Contributions to the Decision Theoretic Foundations of Machine Learning and Robust Statistics under Weakly Structured Information</a></b></div>
-    <div class="pub-meta">Habilitation thesis, Department of Statistics, LMU Munich (2025)</div>
+    <div class="pub-title"><b><a href="https://riviste.unimi.it/index.php/thereasoner/issue/view/2303" class="paper-link">MuST 9: Evidence, Inference, and Risk</a></b></div>
+    <div class="pub-meta">The Reasoner (2016)</div>
 
       <details><summary>Abstract</summary>
-    This habilitation thesis is cumulative and, therefore, is collecting and connecting research that I (together with several co-authors) have conducted over the last few years. Thus, the absolute core of the work is formed by the ten publications listed on page 5 under the name Contributions 1 to 10. The references to the complete versions of these articles are also found in this list, making them as easily accessible as possible for readers wishing to dive deep into the different research projects. The chapters following this thesis, namely Parts A to C and the concluding remarks, serve to place the articles in a larger scientific context, to (briefly) explain their respective content on a less formal level, and to highlight some interesting perspectives for future research in their respective contexts. Naturally, therefore, the following presentation has neither the level of detail nor the formal rigor that can (hopefully) be found in the papers. The purpose of the following text is to provide the reader an easy and high-level access to this interesting and important research field as a whole, thereby, advertising it to a broader audience.
+   A short report on the nonth volume of the Munich-Sidney-Tilburg conference that has taken place at LMU Munich in 2016.
      </details>
   </div>
-  <img src="/assets/lmu.jpg">
-</div>
-
-<div class="pub thesis">
-  <div class="pub-left">
-    <div class="pub-title"><b><a href="https://doi.org/10.5282/edoc.22653" class="paper-link">Some contributions to decision making in complex information settings with imprecise probabilities and incomplete preferences: theoretical and algorithmic results</a></b></div>
-    <div class="pub-meta">Doctoral dissertation, Department of Statistics, LMU Munich (2018)</div>
-
-      <details><summary>Abstract</summary>
-    A significant amount of the challenges arising in the modern sciences can be reformulated as
-some suitable problem belonging to the theory of Decision Under Uncertainty. This includes
-parameter estimation and hypothesis testing in Statistics, modeling an agent’s preferences and
-choice behavior in Philosophy and Economics or the formalization of game theoretic problems.
-The basic model of this theory is equally simple and expressive: A decision maker (or agent)
-can choose an alternative (or act) X from a set G of different available options. However, the
-consequence that choosing X ∈ G yields depends on which potential state of the world from a set
-S turns out to be the true one. Formally, the objects of choice are represented by random elements
-X :S →A, where A is a set of consequences for which, usually, some additional order structure
-is available. For this very general setup, several concepts for obtaining an optimal alternative X∗
-from G have been proposed. However, almost all of these concepts (more or less directly) rely
-on the following assumptions: (I) the ability of the agent to characterize her beliefs about the
-states of the world from S by some classical probability measure π and (II) the availability of a
-cardinal utility function that adequately characterizes the agent’s preferences. Additionally, by
-(III) restricting the model to single agents, also the case where decisions have to be formed by
-inhomogeneous groups is excluded in the classical framework.
-The present cumulative PhD project models decision problems in settings with (potentially) very
-weakly structured, or incomplete, information available, i.e. in settings where one or more of the
-classical assumptions (I), (II) and (III) are violated. Moreover, we propose criteria for optimal
-decision making that are applicable in such weakly structured situations. Here, we lay a special
-focus on obtaining new theoretical insights into the properties of these optimal decisions and on
-providing algorithms capable of finding optimal decisions in these complex situations.
-Contribution 1 deals with decision problems where only assumption (I) is violated. We pro
-pose algorithms for computing optimal acts with respect to criteria based on uncertain classical
-probabilities as well as on imprecise probabilities. Further, we give conditions under which ran
-domization in decision making pays out and characterize these in terms of least favorable priors.
-Contribution 2 again deals with violations of assumption (I). We introduce a new decision
-criterion and provide a simple algorithm for evaluating it. Further, we propose two measures for
-quantifying the extent of E-Admissibility and give linear programming algorithms for computing
-these. Finally, we discuss some ideas in the context of ordinal decision theory.
-Contribution 3 investigates simultaneous violations of (I) and (II). We consider acts taking
-values in so-called preference systems and propose three approaches for constructing decision
-criteria: i) generalized expectation intervals, ii) global admissibility, and iii) local admissibility.
-Whenever suitable, we provide linear programming based algorithms for checking optimality.
-Contribution 4 deals with violations of (III). We propose a criterion for evaluating the ade
-quateness of preference aggregation procedures reflecting the group’s homogeneity. We show how
-to approximate our criterion if information is only imperfectly given and how to estimate these
-approximations from data. Finally, we compare common aggregation rules in a simulation study.
-Contribution 5 develops a linear programming method for detecting stochastic dominance for
-random variables with values in a partially ordered set. We study the dual program and discuss
-its properties. Subsequently, we address the question of inference by utilizing resampling methods
-as well as conservative bounds that are given by the application of Vapnik-Chervonenkis theory.
-
-     </details>
-  </div>
-  <img src="/assets/lmu.jpg">
+  <img src="/assets/reasoner.png">
 </div>
 
 <div class="pub thesis">
@@ -590,33 +627,4 @@ for determining optimal decisions.
     <div class="pub-meta">BSc dissertation, Department of Mathematics, LMU Munich (2013)</div>
   </div>
   <img src="/assets/lmu.jpg">
-</div>
-
-
-<!-- ===================================================== -->
-<!-- ================= OTHER ============================= -->
-<!-- ===================================================== -->
-
-<div class="pub other">
-  <div class="pub-left">
-    <div class="pub-title"><b><a href="https://riviste.unimi.it/index.php/thereasoner/issue/view/2363" class="paper-link">What’s hot in Mathematical Philosophy?</a></b></div>
-    <div class="pub-meta">The Reasoner (2018)</div>
-
-      <details><summary>Abstract</summary>
-    An imprecise probabilitymodel P is called two-monotone  if  it  satisfies  the inequality P(A)+P(B)≤P(A∩B)+P(A∪B) for arbitrary events A and B.  Amuch   quoted   phrase   from Peter  Walley, the luminous figure   in   imprecise   probabilities,   is  that  he  doesn’t “...know   any   rationality   argument   for   two-monotonicity, beyond its computational convenience”. And obviously: Using a  model P that  is  two-monotone  is  computationally  very convenient,  since  for  instance  lower  and  upper  expectations of  arbitrary  (bounded)  gambles  can  be  computed  by  closed formulas. So,  more  interestingly:   What  about  the  second part of the statement, the “beyond” part?
-     </details>
-  </div>
-  <img src="/assets/reasoner.png">
-</div>
-
-<div class="pub other">
-  <div class="pub-left">
-    <div class="pub-title"><b><a href="https://riviste.unimi.it/index.php/thereasoner/issue/view/2303" class="paper-link">MuST 9: Evidence, Inference, and Risk</a></b></div>
-    <div class="pub-meta">The Reasoner (2016)</div>
-
-      <details><summary>Abstract</summary>
-   A short report on the nonth volume of the Munich-Sidney-Tilburg conference that has taken place at LMU Munich in 2016.
-     </details>
-  </div>
-  <img src="/assets/reasoner.png">
 </div>
