@@ -190,6 +190,18 @@ function filterPubs(type) {
   <img src="/assets/ecsqaru.webp">
 </div>
 
+<div class="pub preprint">
+  <div class="pub-left">
+    <div class="pub-title"><b><a href="https://arxiv.org/abs/2502.14581" class="paper-link">A Statistical Case Against Empirical Human–AI Alignment</a></b></div>
+    <div class="pub-meta">arXiv (2025)</div>
+
+    <details><summary>Abstract</summary>
+    Empirical human-AI alignment aims to make AI systems act in line with observed human behavior. While noble in its goals, we argue that empirical alignment can inadvertently introduce statistical biases that warrant caution. This position paper thus advocates against naive empirical alignment, offering prescriptive alignment and a posteriori empirical alignment as alternatives. We substantiate our principled argument by tangible examples like human-centric decoding of language models.
+     </details>
+  </div>
+ <img src="/assets/arxiv.jpg">
+</div>
+
 <div class="pub conference">
   <div class="pub-left">
     <div class="pub-title"><b><a href="https://proceedings.neurips.cc/paper_files/paper/2024/hash/b1f140eeee243db24e9e006481b91cf1-Abstract-Conference.html" class="paper-link">Statistical Multicriteria Benchmarking via the GSD-Front</a></b></div>
@@ -332,6 +344,19 @@ function filterPubs(type) {
   <img src="/assets/ipmu.webp">
 </div>
 
+<div class="pub book">
+  <div class="pub-left">
+    <div class="pub-title"><b><a href="https://link.springer.com/chapter/10.1007/978-3-031-15436-2_13" class="paper-link">Quantifying Degrees of E-admissibility in Decision Making with Imprecise Probabilities</a></b></div>
+    <div class="pub-meta">Reflections on the Foundations of Probability and Statistics:
+Essays in Honor of Teddy Seidenfeld, Theory and Decision Library A (2022)</div>
+    
+    <details><summary>Abstract</summary>
+    This paper is concerned with decision making using imprecise probabilities and looks at extensions and aspects of the criterion of E-admissibility, as introduced by Levi and extensively studied and advocated by Teddy Seidenfeld. In the first part, we introduce a decision criterion that allows for explicitly modeling how far maximal decisions in Walley’s sense are accepted to deviate from E-admissibility. We also provide an efficient and simple algorithm based on linear programming theory for this criterion. In the second part of the paper, we propose two measures for quantifying what we call the extent of E-admissibility of an E-admissible act, i.e. the size of the set of measures for which the corresponding act maximizes expected utility. The first measure is the maximal diameter of this set, while the second one relates to the maximal barycentric cube that can be inscribed into it. Also here, for both measures, we give linear programming algorithms capable to deal with them. Finally, we discuss some ideas in the context of ordinal decision theory. The paper concludes with a stylized application example illustrating all introduced concepts.
+     </details>
+  </div>
+  <img src="/assets/festschrift.webp">
+</div>
+
 <div class="pub journal">
   <div class="pub-left">
     <div class="pub-title"><b><a href="https://doi.org/10.1016/j.ijar.2022.01.016" class="paper-link">Information efficient learning of complexly structured preferences: Elicitation procedures and their application to decision making under uncertainty</a></b></div>
@@ -422,29 +447,7 @@ Partial Ordinal and Partial Cardinal Preferences</a></b></div>
 
 
 
-<div class="pub preprint">
-  <div class="pub-left">
-    <div class="pub-title"><b><a href="https://arxiv.org/abs/2602.07593" class="paper-link">Beyond Arrow: From Impossibility to Possibilities in Multi-Criteria Benchmarking</a></b></div>
-    <div class="pub-meta">arXiv (2026)</div>
-  
-  <details><summary>Abstract</summary>
-  Modern benchmarks such as HELM MMLU account for multiple metrics like accuracy, robustness and efficiency. When trying to turn these metrics into a single ranking, natural aggregation procedures can become incoherent or unstable to changes in the model set. We formalize this aggregation as a social choice problem where each metric induces a preference ranking over models on each dataset, and a benchmark operator aggregates these votes across metrics. While prior work has focused on Arrow's impossibility result, we argue that the impossibility often originates from pathological examples and identify sufficient conditions under which these disappear, and meaningful multi-criteria benchmarking becomes possible. In particular, we deal with three restrictions on the combinations of rankings and prove that on single-peaked, group-separable and distance-restricted preferences, the benchmark operator allows for the construction of well-behaved rankings of the involved models. Empirically, we investigate several modern benchmark suites like HELM MMLU and verify which structural conditions are fulfilled on which benchmark problems.
-     </details>
-  </div>
-  <img src="/assets/arxiv.jpg">
-</div>
 
-<div class="pub preprint">
-  <div class="pub-left">
-    <div class="pub-title"><b><a href="https://arxiv.org/abs/2502.14581" class="paper-link">A Statistical Case Against Empirical Human–AI Alignment</a></b></div>
-    <div class="pub-meta">arXiv (2025)</div>
-
-    <details><summary>Abstract</summary>
-    Empirical human-AI alignment aims to make AI systems act in line with observed human behavior. While noble in its goals, we argue that empirical alignment can inadvertently introduce statistical biases that warrant caution. This position paper thus advocates against naive empirical alignment, offering prescriptive alignment and a posteriori empirical alignment as alternatives. We substantiate our principled argument by tangible examples like human-centric decoding of language models.
-     </details>
-  </div>
- <img src="/assets/arxiv.jpg">
-</div>
 
 <div class="pub preprint">
   <div class="pub-left">
@@ -474,18 +477,7 @@ Partial Ordinal and Partial Cardinal Preferences</a></b></div>
 <!-- ================= BOOK CHAPTERS ===================== -->
 <!-- ===================================================== -->
 
-<div class="pub book">
-  <div class="pub-left">
-    <div class="pub-title"><b><a href="https://link.springer.com/chapter/10.1007/978-3-031-15436-2_13" class="paper-link">Quantifying Degrees of E-admissibility in Decision Making with Imprecise Probabilities</a></b></div>
-    <div class="pub-meta">Reflections on the Foundations of Probability and Statistics:
-Essays in Honor of Teddy Seidenfeld, Theory and Decision Library A (2022)</div>
-    
-    <details><summary>Abstract</summary>
-    This paper is concerned with decision making using imprecise probabilities and looks at extensions and aspects of the criterion of E-admissibility, as introduced by Levi and extensively studied and advocated by Teddy Seidenfeld. In the first part, we introduce a decision criterion that allows for explicitly modeling how far maximal decisions in Walley’s sense are accepted to deviate from E-admissibility. We also provide an efficient and simple algorithm based on linear programming theory for this criterion. In the second part of the paper, we propose two measures for quantifying what we call the extent of E-admissibility of an E-admissible act, i.e. the size of the set of measures for which the corresponding act maximizes expected utility. The first measure is the maximal diameter of this set, while the second one relates to the maximal barycentric cube that can be inscribed into it. Also here, for both measures, we give linear programming algorithms capable to deal with them. Finally, we discuss some ideas in the context of ordinal decision theory. The paper concludes with a stylized application example illustrating all introduced concepts.
-     </details>
-  </div>
-  <img src="/assets/festschrift.webp">
-</div>
+
 
 <!-- ===================================================== -->
 <!-- ================= THESES ============================= -->
