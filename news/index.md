@@ -9,7 +9,7 @@ permalink: /news/
 <h2>2026</h2>
 <ul>
     <li>
-    Our paper <strong>Beyond Arrow: From Impossibility to Possibility in Multi-Criteria Benchmarking</strong> was accepted at the <strong>International Conference on Learning Representations (ICLR 2026)</strong>. The paper can be found <a href="https://openreview.net/forum?id=slJMnscpUf&referrer=%5BAuthor%20Console%5D%28%2Fgroup%3Fid%3DICLR.cc%2F2027%2FConference%2FAuthors%23your-submissions%29">here</a>. 
+    Our paper <strong>Beyond Arrow: From Impossibility to Possibility in Multi-Criteria Benchmarking</strong> was accepted at the <strong>International Conference on Learning Representations (ICLR 2027)</strong>. The paper can be found <a href="https://openreview.net/forum?id=slJMnscpUf&referrer=%5BAuthor%20Console%5D%28%2Fgroup%3Fid%3DICLR.cc%2F2027%2FConference%2FAuthors%23your-submissions%29">here</a>. 
   </li>
     <br>
     <li>
