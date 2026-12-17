@@ -255,64 +255,6 @@ function filterPubs(type) {
   <img src="/assets/jmlr.jpg">
 </div>
 
-<div class="pub journal">
-  <div class="pub-left">
-    <div class="pub-title"><b><a href="https://doi.org/10.1016/j.ijar.2022.01.016" class="paper-link">Information efficient learning of complexly structured preferences: Elicitation procedures and their application to decision making under uncertainty</a></b></div>
-    <div class="pub-meta">International Journal of Approximate Reasoning (2022)</div>
-    <span class="tag">SJR Q2 (AI, Applied Math, Theoretical CS)</span>
-
-    <details><summary>Abstract</summary>
-      In this paper we propose efficient methods for elicitation of complexly structured preferences and utilize these in problems of decision making under (severe) uncertainty. Based on the general framework introduced in Jansen et al. (2018) [37], we now design elicitation procedures and algorithms that enable decision makers to reveal their underlying preference system (i.e. two relations, one encoding the ordinal, the other the cardinal part of the preferences) while having to answer as few as possible simple ranking questions. Here, two different approaches are followed. The first approach directly utilizes the collected ranking data for obtaining the ordinal part of the preferences, while their cardinal part is constructed implicitly by measuring the decision maker's consideration times. In contrast, the second approach explicitly elicits also the cardinal part of the decision maker's preference system, however, only an approximate version of it. This approximation is obtained by additionally collecting labels of preference strength during the elicitation procedure. For both approaches, we give conditions under which they produce the decision maker's true preference system and investigate how their efficiency can be improved. For the latter purpose, besides data-free approaches, we also discuss ways for statistically guiding the elicitation procedure if data from elicitations of previous decision makers is available. Finally, we demonstrate how the proposed elicitation methods can be utilized in problems of decision under (severe) uncertainty. Precisely, we show that under certain conditions optimal decisions can be found without fully specifying the preference system.
-    </details>
-  </div>
-  <img src="/assets/ijar.jpg">
-</div>
-
-<div class="pub journal">
-  <div class="pub-left">
-    <div class="pub-title"><b><a href="https://link.springer.com/article/10.1007/s11238-021-09847-8" class="paper-link">Risk Aversion over Finite Domains</a></b></div>
-    <div class="pub-meta">Theory and Decision (2022)</div>
-    <span class="tag">SJR Q1 (Social Sciences, Econ and Finance)</span>
-
-    <details><summary>Abstract</summary>
-     We investigate risk attitudes when the underlying domain of payoffs is finite and the payoffs are, in general, not numerical. In such cases, the traditional notions of absolute risk attitudes, that are designed for convex domains of numerical payoffs, are not applicable. We introduce comparative notions of weak and strong risk attitudes that remain applicable. We examine how they are characterized within the rank-dependent utility model, thus including expected utility as a special case. In particular, we characterize strong comparative risk aversion under rank-dependent utility. This is our main result. From this and other findings, we draw two novel conclusions. First, under expected utility, weak and strong comparative risk aversion are characterized by the same condition over finite domains. By contrast, such is not the case under non-expected utility. Second, under expected utility, weak (respectively: strong) comparative risk aversion is characterized by the same condition when the utility functions have finite range and when they have convex range (alternatively, when the payoffs are numerical and their domain is finite or convex, respectively). By contrast, such is not the case under non-expected utility. Thus, considering comparative risk aversion over finite domains leads to a better understanding of the divide between expected and non-expected utility, more generally, the structural properties of the main models of decision-making under risk.
-    </details>
-  </div>
-  <img src="/assets/11238.webp">
-</div>
-
-<div class="pub journal">
-  <div class="pub-left">
-    <div class="pub-title"><b><a href="https://doi.org/10.1016/j.ijar.2018.04.011" class="paper-link">Concepts for decision making under severe uncertainty with partial ordinal and partial cardinal preferences</a></b></div>
-    <div class="pub-meta">International Journal of Approximate Reasoning (2018)</div>
-<span class="tag">SJR Q2 (AI, Applied Math, Theoretical CS)</span>
-
-    <details><summary>Abstract</summary>
-      We introduce three different approaches for decision making under uncertainty if (I) there is only partial (both cardinally and ordinally scaled) information on an agent's preferences and (II) the uncertainty about the states of nature is described by a credal set (or some other imprecise probabilistic model). Particularly, situation (I) is modeled by a pair of binary relations, one specifying the partial rank order of the alternatives and the other modeling partial information on the strength of preference. Our first approach relies on decision criteria constructing complete rankings of the available acts that are based on generalized expectation intervals. Subsequently, we introduce different concepts of global admissibility that construct partial orders between the available acts by comparing them all simultaneously. Finally, we define criteria induced by suitable binary relations on the set of acts and, therefore, can be understood as concepts of local admissibility. For certain criteria, we provide linear programming based algorithms for checking optimality/admissibility of acts. Additionally, the paper includes a discussion of a prototypical situation by means of a toy example.
-    </details>
-    
-  </div>
-  <img src="/assets/ijar.jpg">
-</div>
-
-<div class="pub journal">
-  <div class="pub-left">
-    <div class="pub-title"><b><a href="https://doi.org/10.1016/j.mathsocsci.2018.09.001" class="paper-link">A probabilistic evaluation framework for preference aggregation reflecting group homogeneity</a></b></div>
-    <div class="pub-meta">Mathematical Social Sciences (2018)</div>
-   <span class="tag">SJR Q2 (Social Sciences)</span>
-
-    <details><summary>Abstract</summary>
-      Groups differ in the homogeneity of their members’ preferences. Reflecting this, we propose a probabilistic criterion for evaluating and comparing the adequateness of preference aggregation procedures that takes into account information on the considered group’s homogeneity structure. Further, we discuss two approaches for approximating our criterion if information is only imperfectly given and show how to estimate these approximations from data. As a preparation, we elaborate some general minimal requirements for measuring homogeneity and discuss a specific proposal for a homogeneity measure. Finally, we investigate our framework by comparing aggregation rules in a simulation study.
-        </details>
-    
-  </div>
-  <img src="/assets/mss.jpg">
-</div>
-
-<!-- ===================================================== -->
-<!-- ================= CONFERENCES ======================= -->
-<!-- ===================================================== -->
-
 <div class="pub conference">
   <div class="pub-left">
     <div class="pub-title"><b><a href="https://proceedings.mlr.press/v216/jansen23a.html" class="paper-link">Robust Statistical Comparison of Random Variables with Locally Varying Scale of Measurement</a></b></div>
@@ -389,6 +331,64 @@ function filterPubs(type) {
   </div>
   <img src="/assets/ipmu.webp">
 </div>
+
+<div class="pub journal">
+  <div class="pub-left">
+    <div class="pub-title"><b><a href="https://doi.org/10.1016/j.ijar.2022.01.016" class="paper-link">Information efficient learning of complexly structured preferences: Elicitation procedures and their application to decision making under uncertainty</a></b></div>
+    <div class="pub-meta">International Journal of Approximate Reasoning (2022)</div>
+    <span class="tag">SJR Q2 (AI, Applied Math, Theoretical CS)</span>
+
+    <details><summary>Abstract</summary>
+      In this paper we propose efficient methods for elicitation of complexly structured preferences and utilize these in problems of decision making under (severe) uncertainty. Based on the general framework introduced in Jansen et al. (2018) [37], we now design elicitation procedures and algorithms that enable decision makers to reveal their underlying preference system (i.e. two relations, one encoding the ordinal, the other the cardinal part of the preferences) while having to answer as few as possible simple ranking questions. Here, two different approaches are followed. The first approach directly utilizes the collected ranking data for obtaining the ordinal part of the preferences, while their cardinal part is constructed implicitly by measuring the decision maker's consideration times. In contrast, the second approach explicitly elicits also the cardinal part of the decision maker's preference system, however, only an approximate version of it. This approximation is obtained by additionally collecting labels of preference strength during the elicitation procedure. For both approaches, we give conditions under which they produce the decision maker's true preference system and investigate how their efficiency can be improved. For the latter purpose, besides data-free approaches, we also discuss ways for statistically guiding the elicitation procedure if data from elicitations of previous decision makers is available. Finally, we demonstrate how the proposed elicitation methods can be utilized in problems of decision under (severe) uncertainty. Precisely, we show that under certain conditions optimal decisions can be found without fully specifying the preference system.
+    </details>
+  </div>
+  <img src="/assets/ijar.jpg">
+</div>
+
+<div class="pub journal">
+  <div class="pub-left">
+    <div class="pub-title"><b><a href="https://link.springer.com/article/10.1007/s11238-021-09847-8" class="paper-link">Risk Aversion over Finite Domains</a></b></div>
+    <div class="pub-meta">Theory and Decision (2022)</div>
+    <span class="tag">SJR Q1 (Social Sciences, Econ and Finance)</span>
+
+    <details><summary>Abstract</summary>
+     We investigate risk attitudes when the underlying domain of payoffs is finite and the payoffs are, in general, not numerical. In such cases, the traditional notions of absolute risk attitudes, that are designed for convex domains of numerical payoffs, are not applicable. We introduce comparative notions of weak and strong risk attitudes that remain applicable. We examine how they are characterized within the rank-dependent utility model, thus including expected utility as a special case. In particular, we characterize strong comparative risk aversion under rank-dependent utility. This is our main result. From this and other findings, we draw two novel conclusions. First, under expected utility, weak and strong comparative risk aversion are characterized by the same condition over finite domains. By contrast, such is not the case under non-expected utility. Second, under expected utility, weak (respectively: strong) comparative risk aversion is characterized by the same condition when the utility functions have finite range and when they have convex range (alternatively, when the payoffs are numerical and their domain is finite or convex, respectively). By contrast, such is not the case under non-expected utility. Thus, considering comparative risk aversion over finite domains leads to a better understanding of the divide between expected and non-expected utility, more generally, the structural properties of the main models of decision-making under risk.
+    </details>
+  </div>
+  <img src="/assets/11238.webp">
+</div>
+
+<div class="pub journal">
+  <div class="pub-left">
+    <div class="pub-title"><b><a href="https://doi.org/10.1016/j.ijar.2018.04.011" class="paper-link">Concepts for decision making under severe uncertainty with partial ordinal and partial cardinal preferences</a></b></div>
+    <div class="pub-meta">International Journal of Approximate Reasoning (2018)</div>
+<span class="tag">SJR Q2 (AI, Applied Math, Theoretical CS)</span>
+
+    <details><summary>Abstract</summary>
+      We introduce three different approaches for decision making under uncertainty if (I) there is only partial (both cardinally and ordinally scaled) information on an agent's preferences and (II) the uncertainty about the states of nature is described by a credal set (or some other imprecise probabilistic model). Particularly, situation (I) is modeled by a pair of binary relations, one specifying the partial rank order of the alternatives and the other modeling partial information on the strength of preference. Our first approach relies on decision criteria constructing complete rankings of the available acts that are based on generalized expectation intervals. Subsequently, we introduce different concepts of global admissibility that construct partial orders between the available acts by comparing them all simultaneously. Finally, we define criteria induced by suitable binary relations on the set of acts and, therefore, can be understood as concepts of local admissibility. For certain criteria, we provide linear programming based algorithms for checking optimality/admissibility of acts. Additionally, the paper includes a discussion of a prototypical situation by means of a toy example.
+    </details>
+    
+  </div>
+  <img src="/assets/ijar.jpg">
+</div>
+
+<div class="pub journal">
+  <div class="pub-left">
+    <div class="pub-title"><b><a href="https://doi.org/10.1016/j.mathsocsci.2018.09.001" class="paper-link">A probabilistic evaluation framework for preference aggregation reflecting group homogeneity</a></b></div>
+    <div class="pub-meta">Mathematical Social Sciences (2018)</div>
+   <span class="tag">SJR Q2 (Social Sciences)</span>
+
+    <details><summary>Abstract</summary>
+      Groups differ in the homogeneity of their members’ preferences. Reflecting this, we propose a probabilistic criterion for evaluating and comparing the adequateness of preference aggregation procedures that takes into account information on the considered group’s homogeneity structure. Further, we discuss two approaches for approximating our criterion if information is only imperfectly given and show how to estimate these approximations from data. As a preparation, we elaborate some general minimal requirements for measuring homogeneity and discuss a specific proposal for a homogeneity measure. Finally, we investigate our framework by comparing aggregation rules in a simulation study.
+        </details>
+    
+  </div>
+  <img src="/assets/mss.jpg">
+</div>
+
+<!-- ===================================================== -->
+<!-- ================= CONFERENCES ======================= -->
+<!-- ===================================================== -->
 
 <div class="pub conference">
   <div class="pub-left">
