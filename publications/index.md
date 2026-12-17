@@ -164,6 +164,71 @@ function filterPubs(type) {
   <img src="/assets/ijar.jpg">
 </div>
 
+<div class="pub conference">
+  <div class="pub-left">
+    <div class="pub-title"><b><a href="https://aclanthology.org/2025.inlg-main.20/" class="paper-link">Statistical Multicriteria Evaluation of LLM-Generated Text</a></b></div>
+    <div class="pub-meta">INLG 2025</div>
+    <span class="tag">CORE B</span>
+
+    <details><summary>Abstract</summary>
+   Assessing the quality of LLM-generated text remains a fundamental challenge in natural language processing. Current evaluation approaches often rely on isolated metrics or simplistic aggregations that fail to capture the nuanced trade-offs between coherence, diversity, fluency, and other relevant indicators of text quality. In this work, we adapt a recently proposed framework for statistical inference based on Generalized Stochastic Dominance (GSD) that addresses three critical limitations in existing benchmarking methodologies: the inadequacy of single-metric evaluation, the incompatibility between cardinal automatic metrics and ordinal human judgments, and the lack of inferential statistical guarantees. The GSD-front approach enables simultaneous evaluation across multiple quality dimensions while respecting their different measurement scales, building upon partial orders of decoding strategies, thus avoiding arbitrary weighting of the involved metrics. By applying this framework to evaluate common decoding strategies against human-generated text, we demonstrate its ability to identify statistically significant performance differences while accounting for potential deviations from the i.i.d. assumption of the sampling design.
+     </details>
+  </div>
+  <img src="/assets/inlg_logo.png">
+</div>
+
+<div class="pub conference">
+  <div class="pub-left">
+    <div class="pub-title"><b><a href="https://link.springer.com/chapter/10.1007/978-3-032-05134-9_13" class="paper-link">Consensus in Motion: A Case of Dynamic Rationality of Sequential Learning in Probability Aggregation</a></b></div>
+    <div class="pub-meta">ECSQARU 2025</div>
+    <span class="tag">CORE C</span>
+
+    <details><summary>Abstract</summary>
+    We propose a framework for probability aggregation based on propositional probability logic. Unlike conventional judgment aggregation, which focuses on static rationality, our model addresses dynamic rationality by ensuring that collective beliefs update consistently with new information. We show that any consensus-compatible and independent aggregation rule on a non-nested agenda is necessarily linear. Furthermore, we provide sufficient conditions for a fair learning process, where individuals initially agree on a specified subset of propositions known as the common ground, and new information is restricted to this shared foundation. This guarantees that updating individual judgments via Bayesian conditioning—whether performed before or after aggregation—yields the same collective belief. A distinctive feature of our framework is its treatment of sequential decision-making, which allows new information to be incorporated progressively through multiple stages while maintaining the established common ground. We illustrate our findings with a running example in a political scenario concerning healthcare and immigration policies.
+     </details>
+  </div>
+  <img src="/assets/ecsqaru.webp">
+</div>
+
+<div class="pub conference">
+  <div class="pub-left">
+    <div class="pub-title"><b><a href="https://proceedings.neurips.cc/paper_files/paper/2024/hash/b1f140eeee243db24e9e006481b91cf1-Abstract-Conference.html" class="paper-link">Statistical Multicriteria Benchmarking via the GSD-Front</a></b></div>
+    <div class="pub-meta">NeurIPS 2024 (Spotlight)</div>
+    <span class="tag">CORE A*</span>
+
+    <details><summary>Abstract</summary>
+      Given the vast number of classifiers that have been (and continue to be) proposed, reliable methods for comparing them are becoming increasingly important. The desire for reliability is broken down into three main aspects: (1) Comparisons should allow for different quality metrics simultaneously. (2) Comparisons should take into account the statistical uncertainty induced by the choice of benchmark suite. (3) The robustness of the comparisons under small deviations in the underlying assumptions should be verifiable. To address (1), we propose to compare classifiers using a generalized stochastic dominance ordering (GSD) and present the GSD-front as an information-efficient alternative to the classical Pareto-front. For (2), we propose a consistent statistical estimator for the GSD-front and construct a statistical test for whether a (potentially new) classifier lies in the GSD-front of a set of state-of-the-art classifiers. For (3), we relax our proposed test using techniques from robust statistics and imprecise probabilities. We illustrate our concepts on the benchmark suite PMLB and on the platform OpenML.
+    </details>
+  </div>
+  <img src="/assets/nips.svg">
+</div>
+
+<div class="pub conference">
+  <div class="pub-left">
+    <div class="pub-title"><b><a href="https://proceedings.neurips.cc/paper_files/paper/2024/hash/0337b41b4e8b2eb5d7ab161ffd42cf3b-Abstract-Conference.html" class="paper-link">Reciprocal Learning</a></b></div>
+    <div class="pub-meta">NeurIPS 2024</div>
+    <span class="tag">CORE A*</span>
+
+    <details><summary>Abstract</summary>
+      We demonstrate that numerous machine learning algorithms are specific instances of one single paradigm: reciprocal learning. These instances range from active learning over multi-armed bandits to self-training. We show that all these algorithms not only learn parameters from data but also vice versa: They iteratively alter training data in a way that depends on the current model fit. We introduce reciprocal learning as a generalization of these algorithms using the language of decision theory. This allows us to study under what conditions they converge. The key is to guarantee that reciprocal learning contracts such that the Banach fixed-point theorem applies. In this way, we find that reciprocal learning converges at linear rates to an approximately optimal model under some assumptions on the loss function, if their predictions are probabilistic and the sample adaption is both non-greedy and either randomized or regularized. We interpret these findings and provide corollaries that relate them to active learning, self-training, and bandits.
+    </details>
+  </div>
+  <img src="/assets/nips.svg">
+</div>
+
+<div class="pub conference">
+  <div class="pub-left">
+    <div class="pub-title"><b><a href="https://link.springer.com/chapter/10.1007/978-3-031-65993-5_13" class="paper-link">Semi-supervised Learning Guided by the Generalized Bayes Rule Under Soft Revision</a></b></div>
+    <div class="pub-meta">SMPS 2024</div>
+   
+
+    <details><summary>Abstract</summary>
+      We provide a theoretical and computational investigation of the Gamma-Maximin method with soft revision, which was recently proposed as a robust criterion for pseudo-label selection (PLS) in semi-supervised learning. Opposed to traditional methods for PLS we use credal sets of priors (“generalized Bayes”) to represent the epistemic modeling uncertainty. These latter are then updated by the Gamma-Maximin method with soft revision. We eventually select pseudo-labeled data that are most likely in light of the least favorable distribution from the so updated credal set. We formalize the task of finding optimal pseudo-labeled data w.r.t. the Gamma-Maximin method with soft revision as an optimization problem. A concrete implementation for the class of logistic models then allows us to compare the predictive power of the method with competing approaches. It is observed that the Gamma-Maximin method with soft revision can achieve very promising results, especially when the proportion of labeled data is low.
+    </details>
+  </div>
+  <img src="/assets/smps.webp">
+</div>
+
 <div class="pub journal">
   <div class="pub-left">
     <div class="pub-title"><b><a href="https://doi.org/10.1016/j.ijar.2024.109166" class="paper-link">Comparing Machine Learning Algorithms by Union-Free Generic Depth</a></b></div>
@@ -247,71 +312,6 @@ function filterPubs(type) {
 <!-- ===================================================== -->
 <!-- ================= CONFERENCES ======================= -->
 <!-- ===================================================== -->
-
-<div class="pub conference">
-  <div class="pub-left">
-    <div class="pub-title"><b><a href="https://aclanthology.org/2025.inlg-main.20/" class="paper-link">Statistical Multicriteria Evaluation of LLM-Generated Text</a></b></div>
-    <div class="pub-meta">INLG 2025</div>
-    <span class="tag">CORE B</span>
-
-    <details><summary>Abstract</summary>
-   Assessing the quality of LLM-generated text remains a fundamental challenge in natural language processing. Current evaluation approaches often rely on isolated metrics or simplistic aggregations that fail to capture the nuanced trade-offs between coherence, diversity, fluency, and other relevant indicators of text quality. In this work, we adapt a recently proposed framework for statistical inference based on Generalized Stochastic Dominance (GSD) that addresses three critical limitations in existing benchmarking methodologies: the inadequacy of single-metric evaluation, the incompatibility between cardinal automatic metrics and ordinal human judgments, and the lack of inferential statistical guarantees. The GSD-front approach enables simultaneous evaluation across multiple quality dimensions while respecting their different measurement scales, building upon partial orders of decoding strategies, thus avoiding arbitrary weighting of the involved metrics. By applying this framework to evaluate common decoding strategies against human-generated text, we demonstrate its ability to identify statistically significant performance differences while accounting for potential deviations from the i.i.d. assumption of the sampling design.
-     </details>
-  </div>
-  <img src="/assets/inlg_logo.png">
-</div>
-
-<div class="pub conference">
-  <div class="pub-left">
-    <div class="pub-title"><b><a href="https://link.springer.com/chapter/10.1007/978-3-032-05134-9_13" class="paper-link">Consensus in Motion: A Case of Dynamic Rationality of Sequential Learning in Probability Aggregation</a></b></div>
-    <div class="pub-meta">ECSQARU 2025</div>
-    <span class="tag">CORE C</span>
-
-    <details><summary>Abstract</summary>
-    We propose a framework for probability aggregation based on propositional probability logic. Unlike conventional judgment aggregation, which focuses on static rationality, our model addresses dynamic rationality by ensuring that collective beliefs update consistently with new information. We show that any consensus-compatible and independent aggregation rule on a non-nested agenda is necessarily linear. Furthermore, we provide sufficient conditions for a fair learning process, where individuals initially agree on a specified subset of propositions known as the common ground, and new information is restricted to this shared foundation. This guarantees that updating individual judgments via Bayesian conditioning—whether performed before or after aggregation—yields the same collective belief. A distinctive feature of our framework is its treatment of sequential decision-making, which allows new information to be incorporated progressively through multiple stages while maintaining the established common ground. We illustrate our findings with a running example in a political scenario concerning healthcare and immigration policies.
-     </details>
-  </div>
-  <img src="/assets/ecsqaru.webp">
-</div>
-
-<div class="pub conference">
-  <div class="pub-left">
-    <div class="pub-title"><b><a href="https://proceedings.neurips.cc/paper_files/paper/2024/hash/b1f140eeee243db24e9e006481b91cf1-Abstract-Conference.html" class="paper-link">Statistical Multicriteria Benchmarking via the GSD-Front</a></b></div>
-    <div class="pub-meta">NeurIPS 2024 (Spotlight)</div>
-    <span class="tag">CORE A*</span>
-
-    <details><summary>Abstract</summary>
-      Given the vast number of classifiers that have been (and continue to be) proposed, reliable methods for comparing them are becoming increasingly important. The desire for reliability is broken down into three main aspects: (1) Comparisons should allow for different quality metrics simultaneously. (2) Comparisons should take into account the statistical uncertainty induced by the choice of benchmark suite. (3) The robustness of the comparisons under small deviations in the underlying assumptions should be verifiable. To address (1), we propose to compare classifiers using a generalized stochastic dominance ordering (GSD) and present the GSD-front as an information-efficient alternative to the classical Pareto-front. For (2), we propose a consistent statistical estimator for the GSD-front and construct a statistical test for whether a (potentially new) classifier lies in the GSD-front of a set of state-of-the-art classifiers. For (3), we relax our proposed test using techniques from robust statistics and imprecise probabilities. We illustrate our concepts on the benchmark suite PMLB and on the platform OpenML.
-    </details>
-  </div>
-  <img src="/assets/nips.svg">
-</div>
-
-<div class="pub conference">
-  <div class="pub-left">
-    <div class="pub-title"><b><a href="https://proceedings.neurips.cc/paper_files/paper/2024/hash/0337b41b4e8b2eb5d7ab161ffd42cf3b-Abstract-Conference.html" class="paper-link">Reciprocal Learning</a></b></div>
-    <div class="pub-meta">NeurIPS 2024</div>
-    <span class="tag">CORE A*</span>
-
-    <details><summary>Abstract</summary>
-      We demonstrate that numerous machine learning algorithms are specific instances of one single paradigm: reciprocal learning. These instances range from active learning over multi-armed bandits to self-training. We show that all these algorithms not only learn parameters from data but also vice versa: They iteratively alter training data in a way that depends on the current model fit. We introduce reciprocal learning as a generalization of these algorithms using the language of decision theory. This allows us to study under what conditions they converge. The key is to guarantee that reciprocal learning contracts such that the Banach fixed-point theorem applies. In this way, we find that reciprocal learning converges at linear rates to an approximately optimal model under some assumptions on the loss function, if their predictions are probabilistic and the sample adaption is both non-greedy and either randomized or regularized. We interpret these findings and provide corollaries that relate them to active learning, self-training, and bandits.
-    </details>
-  </div>
-  <img src="/assets/nips.svg">
-</div>
-
-<div class="pub conference">
-  <div class="pub-left">
-    <div class="pub-title"><b><a href="https://link.springer.com/chapter/10.1007/978-3-031-65993-5_13" class="paper-link">Semi-supervised Learning Guided by the Generalized Bayes Rule Under Soft Revision</a></b></div>
-    <div class="pub-meta">SMPS 2024</div>
-   
-
-    <details><summary>Abstract</summary>
-      We provide a theoretical and computational investigation of the Gamma-Maximin method with soft revision, which was recently proposed as a robust criterion for pseudo-label selection (PLS) in semi-supervised learning. Opposed to traditional methods for PLS we use credal sets of priors (“generalized Bayes”) to represent the epistemic modeling uncertainty. These latter are then updated by the Gamma-Maximin method with soft revision. We eventually select pseudo-labeled data that are most likely in light of the least favorable distribution from the so updated credal set. We formalize the task of finding optimal pseudo-labeled data w.r.t. the Gamma-Maximin method with soft revision as an optimization problem. A concrete implementation for the class of logistic models then allows us to compare the predictive power of the method with competing approaches. It is observed that the Gamma-Maximin method with soft revision can achieve very promising results, especially when the proportion of labeled data is low.
-    </details>
-  </div>
-  <img src="/assets/smps.webp">
-</div>
 
 <div class="pub conference">
   <div class="pub-left">
