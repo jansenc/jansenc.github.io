@@ -9,6 +9,11 @@ permalink: /news/
 <h2>2026</h2>
 <ul>
     <li>
+    We will be hosting the 
+<strong>3rd Workshop on Learning under Weakly Structured Information (LuWSI 2027)</strong> at Lancaster University Leipzig on 22–23 March 2027, building on the two fantastic workshops held in Munich (2024) and Tübingen (2025). Stay tuned for updates!
+  </li>
+    <br>
+    <li>
     Our paper <strong>Beyond Arrow: From Impossibility to Possibility in Multi-Criteria Benchmarking</strong> was accepted at the <strong>International Conference on Learning Representations (ICLR 2027)</strong>. The paper can be found <a href="https://openreview.net/forum?id=slJMnscpUf&referrer=%5BAuthor%20Console%5D%28%2Fgroup%3Fid%3DICLR.cc%2F2027%2FConference%2FAuthors%23your-submissions%29">here</a>. 
   </li>
     <br>
