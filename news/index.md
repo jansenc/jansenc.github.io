@@ -12,6 +12,10 @@ permalink: /news/
     Our paper <strong>Beyond Arrow: From Impossibility to Possibility in Multi-Criteria Benchmarking</strong> was accepted at the <strong>International Conference on Learning Representations (ICLR 2027)</strong>. The paper can be found <a href="https://openreview.net/forum?id=slJMnscpUf&referrer=%5BAuthor%20Console%5D%28%2Fgroup%3Fid%3DICLR.cc%2F2027%2FConference%2FAuthors%23your-submissions%29">here</a>. 
   </li>
     <br>
+<li>
+    I gave a talk at the <strong>Winter probabilistic / physics informed deep learning workshop</strong>  in Würzburg. The slides can be found <a href="https://openreview.net/forum?id=slJMnscpUf&referrer=%5BAuthor%20Console%5D%28%2Fgroup%3Fid%3DICLR.cc%2F2027%2FConference%2FAuthors%23your-submissions%29">here</a>. 
+  </li>
+    <br>
     <li>
     I have been awarded <strong>Fellowship of the Higher Education Academy (FHEA)</strong> in recognition of my teaching practice and commitment to excellence in higher education.
          </li>
